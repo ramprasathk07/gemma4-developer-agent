@@ -1,0 +1,11 @@
+# Modified from Idris v24 (Apache-2.0) through the V7 bundle by prvsiyan. Changes are listed in NOTICE.txt.
+name: swe_agent
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

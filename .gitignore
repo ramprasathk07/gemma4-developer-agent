@@ -1,0 +1,8 @@
+*.zip
+*.whl
+__pycache__/
+.ipynb_checkpoints/
+gemma4_output/
+adkvenv/
+*.stackdump
+docs/

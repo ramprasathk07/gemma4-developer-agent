@@ -1,0 +1,22 @@
+Bundle: V7, built on V6 (zip sha256 a7548a99...), which is field settings on the reproduce-first bundle (V5, retry2, zip sha256 31ac168c...), which is built on the 34-tool-calls bundle (zip sha256 3c224888...), which derives from the Idris v24 Gemma 4 agent.
+
+Base: agent v24 by MUHAMMED IDRIS BIN YACOOB, published under the Apache License 2.0
+(Kaggle dataset muhammedidris28/gemma4-agent-runs, agents/v24).
+
+Changes from the base are listed in the NOTICE of the V5 bundle, which this bundle keeps unchanged except as listed here.
+
+Further changes in this bundle (2026-11-12):
+- configs/sampling.yaml: temperature 1.0 changed to 0.2, top_k 64 removed. max_output_tokens 8192, top_p 0.95 and thinking budget 4096 unchanged.
+- eval_config.yaml: only the comment line changes. timeout_seconds 60, max_tool_calls 34, max_time_minutes 8, max_turns 80 unchanged.
+- agent.yaml: write_file (as in the base) and the harness graph tools get_code_neighbors, search_similar_code and get_code_subgraph added to tools.
+- prompts/system.md: an optional search_similar_code line in section 2; the new-file sentence in section 4 now names write_file; a submit-once rule after CHECK PASSED in section 7.
+- agent.yaml, eval_config.yaml, configs/sampling.yaml: a one-line comment naming the base and this notice.
+
+Further changes in V7 (2026-11-12):
+- agent.yaml: write_file removed from tools again.
+- prompts/system.md: the optional search_similar_code line in section 2 becomes an optional get_code_neighbors line; the new-file sentence in section 4 is back to the V5 wording.
+
+The settings follow values common among public bundles for this competition; no text from those bundles is included.
+
+Licensed under the Apache License 2.0, see LICENSE.txt.
+Scores reported for the base bundle belong to its author and are not claims for this bundle.

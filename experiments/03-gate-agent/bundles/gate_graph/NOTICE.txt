@@ -1,0 +1,9 @@
+Bundle: gate_graph, built on the V7 bundle by prvsiyan (Kaggle notebooks Gemma and the Unclosed Quotation and Gemma and the Dress Rehearsal, Apache-2.0), which derives from agent v24 by MUHAMMED IDRIS BIN YACOOB (Kaggle dataset muhammedidris28/gemma4-agent-runs, agents/v24, Apache-2.0).
+
+Changes from V7 (2026-11-13):
+- prompts/system.md: budget line matches eval_config; a short-thoughts line; section 2 lists candidates with one multi-pattern git grep and reads the function plus one existing test in one command; edit deadline moved from call 16 to call 12; twin and sibling rules added to section 4.
+- eval_config.yaml: max_tool_calls and max_turns changed (see the file). timeout_seconds 60 kept.
+- agent.yaml: get_code_subgraph removed from tools; the optional get_code_neighbors line of V7 is kept.
+
+Licensed under the Apache License 2.0, see LICENSE.txt.
+Scores reported for the base bundles belong to their authors and are not claims for this bundle.
